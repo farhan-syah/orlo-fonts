@@ -1,0 +1,54 @@
+FONTLOG for Orlo Sans and Orlo Mono
+===================================
+
+This file explains where the Orlo fonts come from and what changed in each version.
+The licence is in OFL.txt.
+
+
+About the fonts
+---------------
+
+Orlo Sans is a sans-serif font for tables, dashboards and app interfaces.
+Orlo Mono is a monospace font for code, terminals and technical tables.
+
+Both come in nine weights, from Thin to Black, each with an italic. They are available as
+standard TTF files, variable TTF files and WOFF2 web fonts.
+
+Download: https://github.com/farhan-syah/orlo-fonts/releases
+
+
+What came from each font
+------------------------
+
+Orlo Sans
+- Zeitgeist, a version of Geist: the upright Latin letters, numbers, punctuation and accents,
+  with their spacing.
+- Geist Italic 1.9.2: the italic Latin letters, numbers, punctuation and accents, with their
+  spacing.
+- Inter and Inter Italic 4.1: the Cyrillic and Greek letters, most math signs, and the
+  currency signs, arrows and legal signs missing from the fonts above.
+- Drawn for Orlo: dashes, minus and equals signs, box-drawing lines, check boxes, interface
+  symbols, and some math and engineering drawing symbols.
+
+Orlo Mono
+- Geist Mono 1.9.2: the Latin letters, numbers, punctuation and accents.
+- Inter 4.1: the Greek letters missing from Geist Mono (α β γ δ ε ζ η θ ρ σ τ φ ω Σ).
+- Drawn for Orlo: math signs, technical symbols, the lowercase l, the vertical bar,
+  box-drawing lines, blocks, Braille, terminal prompt (Powerline) symbols, interface icons and
+  coding ligatures.
+
+All of these fonts use the SIL Open Font License 1.1. None reserves its font name.
+
+
+Changes
+-------
+
+1.000
+- First release of Orlo Sans and Orlo Mono.
+
+
+Thanks
+------
+
+Vercel and basement.studio, who made Geist. The Zeitgeist contributors. Rasmus Andersson and
+the Inter contributors.
