@@ -7,7 +7,7 @@ each font.
 Zeitgeist, a version of Geist
 Copyright (c) 2023 Vercel, in collaboration with basement.studio
 
-Geist Italic and Geist Mono, version 1.9.2
+Geist, Geist Italic and Geist Mono, version 1.9.2
 Copyright 2026 The Geist Project Authors (https://github.com/vercel/geist-font)
 
 Inter and Inter Italic, version 4.1

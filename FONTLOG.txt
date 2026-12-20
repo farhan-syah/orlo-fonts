@@ -25,6 +25,8 @@ Orlo Sans
   with their spacing.
 - Geist Italic 1.9.2: the italic Latin letters, numbers, punctuation and accents, with their
   spacing.
+- Geist 1.9.2: the Vietnamese horn, hook above and stacked tone marks, and where each
+  Vietnamese mark sits on its letter.
 - Inter and Inter Italic 4.1: the Cyrillic and Greek letters, most math signs, and the
   currency signs, arrows and legal signs missing from the fonts above.
 - Drawn for Orlo: dashes, minus and equals signs, box-drawing lines, check boxes, interface
@@ -42,6 +44,10 @@ All of these fonts use the SIL Open Font License 1.1. None reserves its font nam
 
 Changes
 -------
+
+Orlo Sans 1.100
+- Vietnamese, in every weight and the italics.
+- Orlo Mono stays at 1.000.
 
 1.000
 - First release of Orlo Sans and Orlo Mono.

@@ -1,8 +1,9 @@
 # Changelog
 
-## Unreleased
+## 1.100
 
 - **Orlo Sans:** Vietnamese, in every weight and the italics.
+- **Orlo Mono:** unchanged, still 1.000.
 
 ## 1.000
 
