@@ -103,10 +103,16 @@ Each file holds every weight from 100 to 900. Browsers also open up Orlo Sans fo
 | Malay, Indonesian, Filipino, Turkish, Polish, Czech, Swedish | Yes | Yes |
 | Russian, Ukrainian, Bulgarian, Serbian, Kazakh | Yes | Yes |
 | Greek | Yes | No, only the letters common in math and engineering |
-| Vietnamese | No | Yes |
+| Vietnamese | Yes | Yes |
 | Chinese, Japanese, Korean, Arabic, Hindi, Thai | No | No |
 
 Many other languages that use the Latin or Cyrillic alphabet also work. Orlo has no emoji.
+
+For Chinese, Japanese or Korean text, list a font for that script after Orlo. The browser takes each character from the first font that has it:
+
+```css
+body { font-family: "Orlo Sans", "Noto Sans CJK SC", "Noto Sans CJK JP", sans-serif; }
+```
 
 ## Optional styles
 

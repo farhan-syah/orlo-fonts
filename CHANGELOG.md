@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- **Orlo Sans:** Vietnamese, in every weight and the italics.
+
 ## 1.000
 
 The first public release.
