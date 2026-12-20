@@ -101,8 +101,8 @@ Each file holds every weight from 100 to 900. Browsers also open up Orlo Sans fo
 |---|---|---|
 | English, Spanish, French, German, Portuguese, Italian | Yes | Yes |
 | Malay, Indonesian, Filipino, Turkish, Polish, Czech, Swedish | Yes | Yes |
-| Russian, Ukrainian, Bulgarian, Serbian, Kazakh | Yes | Yes |
-| Greek | Yes | No, only the letters common in math and engineering |
+| Russian, Ukrainian, Bulgarian, Serbian, Kazakh, Uzbek, Tajik, Turkmen | Yes | Yes |
+| Greek | Yes | No, only the letters common in math and engineering, with their capitals |
 | Vietnamese | Yes | Yes |
 | Chinese, Japanese, Korean, Arabic, Hindi, Thai | No | No |
 

@@ -45,6 +45,14 @@ All of these fonts use the SIL Open Font License 1.1. None reserves its font nam
 Changes
 -------
 
+Orlo Sans 1.200 and Orlo Mono 1.100
+- Orlo Sans: Tajik, Uzbek and Turkmen.
+- Orlo Mono: capitals for the Greek letters. Accents attach to Cyrillic and Greek letters
+  and others that had no anchor.
+- Both: soft-dotted letters such as Ukrainian і and Lithuanian į drop their dot under an
+  accent. Glyphs whose contours overlap carry the TrueType overlap flag, so FreeType draws
+  them without dark spots where the contours cross.
+
 Orlo Sans 1.100
 - Vietnamese, in every weight and the italics.
 - Orlo Mono stays at 1.000.
