@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.300
+
+Orlo Sans 1.300 and Orlo Mono 1.200.
+
+- **Orlo Mono:** the italic letters now match the upright ones. `a`, `g`, `f`, `z`, `i` and a few others had different shapes in italic, such as a round `a` and an open-tailed `g`. Widths are unchanged.
+- **Orlo Sans:** the same fix for the italic Cyrillic `а`, `е`, `ё` and `ә`, the long s `ſ` and the peseta sign `₧`. Their widths changed, so italic text that uses them can wrap differently.
+- **Both:** the upright fonts are unchanged.
+
 ## 1.200
 
 Orlo Sans 1.200 and Orlo Mono 1.100.
