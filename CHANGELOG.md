@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.400
+
+Orlo Sans 1.400 and Orlo Mono 1.300.
+
+- **Orlo kit:** new. One stylesheet sets the size, weight and line height of text, headings, tables, forms and code for a whole site. `tokens.json` holds the same values for native apps.
+- **Orlo Sans:** the weights step evenly, so Medium no longer looks much stronger than Regular. Text in Medium, SemiBold, Bold and ExtraBold is a little narrower, so it can wrap differently.
+- **Orlo Mono:** 222 more characters, with all of modern Greek, more accented letters, currencies and math signs. Bold and Black are heavier. Widths are unchanged.
+
 ## 1.300
 
 Orlo Sans 1.300 and Orlo Mono 1.200.

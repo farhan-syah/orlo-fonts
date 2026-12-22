@@ -53,47 +53,28 @@ The second line turns on coding ligatures. Leave it out to see every character a
 
 ## Use Orlo on a website
 
-1. Copy the files you need from the `webfonts` folder to a `fonts` folder on your site.
-2. Add this CSS:
+1. Download `OrloKit` from the [latest release](https://github.com/farhan-syah/orlo-fonts/releases/latest), unzip it and copy the folder to your site.
+2. Link its stylesheet:
 
-```css
-@font-face {
-  font-family: "Orlo Sans";
-  src: url("/fonts/OrloSans%5Bopsz,wght%5D.woff2") format("woff2");
-  font-weight: 100 900;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Orlo Sans";
-  src: url("/fonts/OrloSans-Italic%5Bopsz,wght%5D.woff2") format("woff2");
-  font-weight: 100 900;
-  font-style: italic;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Orlo Mono";
-  src: url("/fonts/OrloMono%5Bwght%5D.woff2") format("woff2");
-  font-weight: 100 900;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Orlo Mono";
-  src: url("/fonts/OrloMono-Italic%5Bwght%5D.woff2") format("woff2");
-  font-weight: 100 900;
-  font-style: italic;
-  font-display: swap;
-}
-
-body { font-family: "Orlo Sans", sans-serif; }
-code { font-family: "Orlo Mono", monospace; }
-
-/* Line up numbers in tables */
-td { font-variant-numeric: tabular-nums; }
+```html
+<link rel="stylesheet" href="/orlo-kit/orlo.css">
 ```
 
-Each file holds every weight from 100 to 900. Browsers also open up Orlo Sans for you at sizes below 14 px.
+Write plain HTML. Headings, text, tables, forms and code get a clear size, weight and line height, and numbers line up in tables. Phones and tablets get larger text. Your own CSS always wins over the kit's.
+
+| To get | Do this |
+|---|---|
+| Smaller, tighter text for a dense panel | Add `data-orlo-density="compact"` to the panel |
+| Large text for a TV or wall display | Add `data-orlo-density="distance"` to `<html>` |
+| Small print on any element | Add `class="orlo-caption"` |
+| Serial numbers where `0` and `O` look different | Add `class="orlo-id"` |
+| The right line height for Vietnamese | Add `lang="vi"` to the text |
+
+Open `example.html` in the kit to see it at work.
+
+### In a native app
+
+`tokens.json` in the kit lists the same sizes, weights and line heights in the Design Tokens format. Pixel values are dp on Android and points on iOS and macOS. Set the `opsz` axis to the listed value, because only browsers set it for you.
 
 ## Languages
 
@@ -102,7 +83,7 @@ Each file holds every weight from 100 to 900. Browsers also open up Orlo Sans fo
 | English, Spanish, French, German, Portuguese, Italian | Yes | Yes |
 | Malay, Indonesian, Filipino, Turkish, Polish, Czech, Swedish | Yes | Yes |
 | Russian, Ukrainian, Bulgarian, Serbian, Kazakh, Uzbek, Tajik, Turkmen | Yes | Yes |
-| Greek | Yes | No, only the letters common in math and engineering, with their capitals |
+| Greek | Yes | Yes |
 | Vietnamese | Yes | Yes |
 | Chinese, Japanese, Korean, Arabic, Hindi, Thai | No | No |
 

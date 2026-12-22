@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orlo kit example</title>
+<link rel="stylesheet" href="orlo.css">
+<!-- Layout only. Every font, size, weight and line height comes from orlo.css. -->
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0; padding: 1.5rem; display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(min(26rem, 100%), 1fr)); }
+  section { border: 1px solid color-mix(in srgb, currentColor 18%, transparent); border-radius: 8px; padding: 1rem 1.25rem; }
+  h1, h2, h3, p { margin: 0 0 .5rem; }
+  table { width: 100%; border-collapse: collapse; margin-bottom: .75rem; }
+  th, td { text-align: start; padding: .25rem 0; border-top: 1px solid color-mix(in srgb, currentColor 12%, transparent); }
+  td:last-child, th:last-child { text-align: end; }
+  pre { margin: 0; overflow: auto; }
+</style>
+</head>
+<body>
+<section>
+  <h1>Pump station 4</h1>
+  <p>Flow is steady. Run <code>orlo status --json</code> for the raw values.</p>
+  <table>
+    <tr><th>Reading</th><th>Value</th></tr>
+    <tr><td>Inlet pressure</td><td>1,204.50 kPa</td></tr>
+    <tr><td>Outlet pressure</td><td>987.15 kPa</td></tr>
+    <tr><td>Drift</td><td>−0.05 ±0.02 mm</td></tr>
+  </table>
+  <label>Set point <input type="number" value="1200"></label> <button>Save</button>
+  <p><small>Updated <time>10:30:15</time> · Serial <span class="orlo-id">SO0O1Il-B8</span></small></p>
+</section>
+<section data-orlo-density="compact">
+  <h2>Compact panel</h2>
+  <h3>Bolts</h3>
+  <table>
+    <tr><th>Part</th><th>Torque</th></tr>
+    <tr><td>M10 × 1.5</td><td>49.0 N·m</td></tr>
+    <tr><td>M12 × 1.75</td><td>85.0 N·m</td></tr>
+  </table>
+  <pre>fn main() {
+    let total = rows.iter().map(|r| r.kpa).sum();
+    if total != 0 &amp;&amp; total >= 10 { report(total); }
+}</pre>
+</section>
+<section>
+  <h2>Languages</h2>
+  <p lang="vi">Áp suất đầu vào ổn định. Ẫ Ệ Ở</p>
+  <p lang="ru">Давление на входе стабильно.</p>
+  <p lang="el">Η πίεση εισόδου είναι σταθερή.</p>
+</section>
+</body>
+</html>
