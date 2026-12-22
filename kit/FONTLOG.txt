@@ -1,5 +1,5 @@
-FONTLOG for Orlo Sans and Orlo Mono
-===================================
+FONTLOG for Orlo Sans, Orlo Mono and Orlo Arabic
+================================================
 
 This file explains where the Orlo fonts come from and what changed in each version.
 The licence is in OFL.txt.
@@ -10,9 +10,12 @@ About the fonts
 
 Orlo Sans is a sans-serif font for tables, dashboards and app interfaces.
 Orlo Mono is a monospace font for code, terminals and technical tables.
+Orlo Arabic is a preview of an Arabic font that matches Orlo Sans. Nobody who reads the script
+has reviewed it.
 
-Both come in nine weights, from Thin to Black, each with an italic. They are available as
-standard TTF files, variable TTF files and WOFF2 web fonts.
+All come in nine weights, from Thin to Black. Orlo Sans and Orlo Mono have an italic for each,
+and Orlo Arabic has none. They are available as standard TTF files, variable TTF files and
+WOFF2 web fonts.
 
 Download: https://github.com/farhan-syah/orlo-fonts/releases
 
@@ -40,7 +43,7 @@ Orlo Mono
   box-drawing lines, blocks, Braille, terminal prompt (Powerline) symbols, interface icons and
   coding ligatures.
 
-Orlo Arabic (in development, not released)
+Orlo Arabic (preview)
 - Vazirmatn 33.003, the version with round dots: the Arabic letters, figures, vowel marks and
   punctuation, with their joining rules and spacing.
 - Noto Sans Arabic 2.013: number, year, page and verse signs, two Urdu honorifics, two
@@ -56,7 +59,8 @@ All of these fonts use the SIL Open Font License 1.1. None reserves its font nam
 Changes
 -------
 
-Orlo Sans 1.400 and Orlo Mono 1.300
+Orlo Sans 1.400, Orlo Mono 1.300 and Orlo Arabic 0.100
+- Orlo Arabic: new, as a preview.
 - Orlo Sans: even steps between the weights. Medium, SemiBold, Bold and ExtraBold are lighter.
 - Orlo Mono: 222 more characters, with all of modern Greek, more accented Latin letters,
   currencies and math signs. The heavy weights are heavier. The Cyrillic letters Љ, љ, Њ and њ

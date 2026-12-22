@@ -28,6 +28,22 @@
   font-style: italic;
   font-display: swap;
 }
+@font-face {
+  font-family: "Orlo Sans";
+  src: url("fonts/orlo-arabic.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFC;
+}
+@font-face {
+  font-family: "Orlo Sans";
+  src: url("fonts/orlo-arabic.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFC;
+}
 /* System fonts at Orlo's width, shown while it loads, so the page does not jump. */
 @font-face {
   font-family: "Orlo Sans Fallback";
@@ -204,6 +220,10 @@
 :where(:root, [lang]):where(:lang(vi)) {
   --orlo-least-line: 1.42;
   line-height: max(1lh, 1.42em);
+}
+:where(:root, [lang]):where(:lang(ar), :lang(fa), :lang(ur), :lang(ckb), :lang(ps), :lang(ms-Arab)) {
+  --orlo-least-line: 1.55;
+  line-height: max(1lh, 1.55em);
 }
 body, [data-orlo-density], .orlo-body {
   font: var(--orlo-body);

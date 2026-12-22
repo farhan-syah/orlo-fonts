@@ -4,8 +4,9 @@ Orlo is a free, open-source font family for apps, dashboards and code. It stays 
 
 - **Orlo Sans** is for tables, dashboards, forms and app interfaces.
 - **Orlo Mono** is a monospace font for code editors, terminals and technical tables.
+- **Orlo Arabic** matches Orlo Sans for Arabic, Persian, Urdu, Jawi and Kurdish. It is a [preview](#orlo-arabic-preview).
 
-You can use both in personal and commercial work. They are based on [Geist](https://github.com/vercel/geist-font) and [Inter](https://github.com/rsms/inter).
+You can use them in personal and commercial work. They are based on [Geist](https://github.com/vercel/geist-font), [Inter](https://github.com/rsms/inter) and [Vazirmatn](https://github.com/rastikerdar/vazirmatn).
 
 ![Orlo Sans and Orlo Mono shown in several weights, with a table of measurements, a code sample and the full alphabet](specimen.png)
 
@@ -13,7 +14,7 @@ You can use both in personal and commercial work. They are based on [Geist](http
 
 ## What you get
 
-- Nine weights, from Thin to Black, each with an italic
+- Nine weights, from Thin to Black, each with an italic in Orlo Sans and Orlo Mono
 - Numbers that line up in columns. Orlo Mono does this by default, and Orlo Sans with [one setting](#optional-styles).
 - Look-alike characters you can tell apart, such as `0` and `O`, or `l` and `I`. Orlo Mono does this by default, and Orlo Sans with [one setting](#optional-styles).
 - Math signs, arrows, box-drawing lines and interface symbols
@@ -22,13 +23,13 @@ You can use both in personal and commercial work. They are based on [Geist](http
 
 ## Install
 
-1. Download `OrloSans` or `OrloMono` from the [latest release](https://github.com/farhan-syah/orlo-fonts/releases/latest) and unzip it.
+1. Download `OrloSans`, `OrloMono` or `OrloArabic` from the [latest release](https://github.com/farhan-syah/orlo-fonts/releases/latest) and unzip it.
 2. Open the `ttf/static` folder. These files work in the most apps.
 3. Install the fonts:
    - **Windows:** select all the files, right-click and choose **Install**.
    - **macOS:** select all the files, open them and choose **Install** in Font Book.
    - **Linux:** copy the files to `~/.local/share/fonts`, then run `fc-cache -f`.
-4. Restart your app and choose **Orlo Sans** or **Orlo Mono** from its font list.
+4. Restart your app and choose **Orlo Sans**, **Orlo Mono** or **Orlo Arabic** from its font list.
 
 ### Which files do I need?
 
@@ -68,7 +69,7 @@ Write plain HTML. Headings, text, tables, forms and code get a clear size, weigh
 | Large text for a TV or wall display | Add `data-orlo-density="distance"` to `<html>` |
 | Small print on any element | Add `class="orlo-caption"` |
 | Serial numbers where `0` and `O` look different | Add `class="orlo-id"` |
-| The right line height for Vietnamese | Add `lang="vi"` to the text |
+| The right line height for Vietnamese or Arabic script | Set the language on the text, such as `lang="vi"` or `lang="ar"` |
 
 Open `example.html` in the kit to see it at work.
 
@@ -85,7 +86,9 @@ Open `example.html` in the kit to see it at work.
 | Russian, Ukrainian, Bulgarian, Serbian, Kazakh, Uzbek, Tajik, Turkmen | Yes | Yes |
 | Greek | Yes | Yes |
 | Vietnamese | Yes | Yes |
-| Chinese, Japanese, Korean, Arabic, Hindi, Thai | No | No |
+| Chinese, Japanese, Korean, Hindi, Thai | No | No |
+
+For Arabic, Persian, Urdu, Jawi and Kurdish, use [Orlo Arabic](#orlo-arabic-preview).
 
 Many other languages that use the Latin or Cyrillic alphabet also work. Orlo has no emoji.
 
@@ -94,6 +97,14 @@ For Chinese, Japanese or Korean text, list a font for that script after Orlo. Th
 ```css
 body { font-family: "Orlo Sans", "Noto Sans CJK SC", "Noto Sans CJK JP", sans-serif; }
 ```
+
+## Orlo Arabic (preview)
+
+Orlo Arabic is new, and nobody who reads the script has reviewed it yet. Check your own text before you use it in a finished product. If you read Arabic, Persian, Urdu, Jawi or Kurdish, [tell us what looks wrong](https://github.com/farhan-syah/orlo-fonts/issues).
+
+It also has the Latin letters, numbers and signs of Orlo Sans, so one font covers mixed text. On a website, the Orlo kit uses it for Arabic letters without extra setup.
+
+It has no italic, no Nastaliq style for Urdu, and few Quran recitation marks. Letters that only other languages use, such as Sindhi, are missing.
 
 ## Optional styles
 
@@ -129,4 +140,4 @@ Orlo is free under the [SIL Open Font License 1.1](OFL.txt).
 
 Found a character that looks wrong or is missing? [Open an issue](https://github.com/farhan-syah/orlo-fonts/issues) with the character, the app, the text size and a screenshot.
 
-Orlo is built from Geist, Zeitgeist and Inter. Thank you to the people who made them. [FONTLOG.txt](FONTLOG.txt) lists what came from each font.
+Orlo is built from Geist, Zeitgeist, Inter, Vazirmatn and Noto Sans Arabic. Thank you to the people who made them. [FONTLOG.txt](FONTLOG.txt) lists what came from each font.
